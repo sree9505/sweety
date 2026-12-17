@@ -1,0 +1,10 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+html { scroll-behavior: smooth; }
+body { margin:0; font-family:'Jost',sans-serif; color:#4a3340; background:#fffaf1; overflow-x:hidden; }
+.bg-sunset { background: linear-gradient(180deg,#fffaf1 0%,#f9e4d4 45%,#f6d5d9 100%); }
+.bg-dusk { background: linear-gradient(180deg,#f6d5d9 0%,#e3d3ea 100%); }
+.paper { background-image: radial-gradient(rgba(201,164,92,.10) 1px, transparent 1px); background-size: 18px 18px; }
+.tape { background: rgba(236,217,174,.75); box-shadow: 0 1px 3px rgba(0,0,0,.15); }
+.vintage { filter: sepia(.28) saturate(1.05) contrast(1.02); }
+.gold-text { background: linear-gradient(90deg,#b98b3e,#e8cf8e,#b98b3e); -webkit-background-clip:text; background-clip:text; color:transparent; }
+@media (prefers-reduced-motion: reduce){ *{animation-duration:.01ms!important;transition-duration:.01ms!important} }
